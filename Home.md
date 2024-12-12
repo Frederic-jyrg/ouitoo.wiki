@@ -1,0 +1,22 @@
+Welcome to the TrackPlotter wiki!
+
+This wiki provides more information about the framework of the project. The project aims to develop a standalone app -kept simple- to the off-trail amateur. Additionally, the hiker, runner, adventurer, might use the app to position him/her self on a map of his/her creation, eventually.
+
+Roughly, the user loads a map, scale and geoposition known, as a background layer. An automatic tracking starts, or on request positioning (the app would provide a button to enforce a call to the geopositioning service).
+The geopoints data of the user positioning will be plotted on a foreground layer. 
+
+At this point, the map is oriented to Polaris.
+
+The basic specific functions would allow to lock the device screen, if used on a smartphone for instance. Such that the only way to orientate the map would be to orientate the device.
+
+Even in lock mode, unlocking would be performed by a non-trivial robust operation (perhaps a touchscreen -?-), to avoid accidental unlocking. Two functions would be allowed, though. First, a "panning" (the action of moving the user view across a larger area on the screen) would be allowed. Second, "zooming" would be allowed.
+As for the unlocking operation, panning and zooming would not be trivial, such that the user can grab the device and touch the screen without effect.
+
+As an option, it might be possible to the user to define his/her own touch keys?
+As another option, the user might choose to orientate the map to the magnetic north. Additionally, the magnetic and/or geographic north could be pointed by a needle in a region of the screen.
+
+As said, the geo-positioning data (geo-coordinates) would be handled simply, as explained in the [Toolkit mappoing](https://drive.google.com/file/d/1lqqeZAD7tDkPIErJcD1z9yXdINS2iBIn/view?usp=drive_link). **As an option**, more complex equations could be implemented (however, it will not be the prime path).
+
+[Toolkit-omapping-12-29-2022.pdf](https://github.com/user-attachments/files/18113706/Toolkit-omapping-12-29-2022.pdf)
+
+
