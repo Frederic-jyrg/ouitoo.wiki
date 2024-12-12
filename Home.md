@@ -25,4 +25,6 @@ A windows app is a feasible milestone, but in this case the geopositioning does 
 
 This app would be for exploration and navigation activities, entertaining and nonprofit.
 
+Further complexity is also foreseen in the future, as pictured by the conceptual view.
+
 
