@@ -5,7 +5,7 @@ This wiki provides more information about the framework of the project. The proj
 Roughly, the user loads a map, scale and geoposition known, as a background layer. An automatic tracking starts, or on request positioning (the app would provide a button to enforce a call to the geopositioning service).
 The geopoints data of the user positioning will be plotted on a foreground layer. 
 
-At this point, the map is oriented to Polaris.
+At this point, the map is "oriented" to Polaris. Meaning, the geographic frame of reference of the map is aligned with the sides of the screen.
 
 The basic specific functions would allow to lock the device screen, if used on a smartphone for instance. Such that the only way to orientate the map would be to orientate the device.
 
@@ -15,8 +15,14 @@ As for the unlocking operation, panning and zooming would not be trivial, such t
 As an option, it might be possible to the user to define his/her own touch keys?
 As another option, the user might choose to orientate the map to the magnetic north. Additionally, the magnetic and/or geographic north could be pointed by a needle in a region of the screen.
 
-As said, the geo-positioning data (geo-coordinates) would be handled simply, as explained in the [Toolkit mappoing](https://drive.google.com/file/d/1lqqeZAD7tDkPIErJcD1z9yXdINS2iBIn/view?usp=drive_link). **As an option**, more complex equations could be implemented (however, it will not be the prime path).
+As said, the geo-positioning data (geo-coordinates) would be handled simply, as explained in the [Toolkit mapping](https://drive.google.com/file/d/1lqqeZAD7tDkPIErJcD1z9yXdINS2iBIn/view?usp=drive_link).
+Paragraph 4.4.3 Frames of Reference on the Topographical Maps of this document can be considered for a first reading.
+ **As an option**, more complex equations could be implemented (however, it will not be the prime path).
 
 [Toolkit-omapping-12-29-2022.pdf](https://github.com/user-attachments/files/18113706/Toolkit-omapping-12-29-2022.pdf)
+
+A windows app is a feasible milestone, but in this case the geopositioning does not make sense. Further complexity and embedding for android, if it is the technical term, has to be foreplanned.
+
+This app would be for exploration and navigation activities, entertaining and nonprofit.
 
 
