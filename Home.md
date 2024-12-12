@@ -23,8 +23,8 @@ Paragraph 4.4.3 Frames of Reference on the Topographical Maps of this document c
 
 A windows app is a feasible milestone, but in this case the geopositioning does not make sense. Further complexity and embedding for android, if it is the technical term, has to be foreplanned.
 
-This app would be for exploration and navigation activities, entertaining and nonprofit.
+This app would be for exploration and navigation activities, entertaining and nonprofit (open source, free).
 
-Further complexity is also foreseen in the future, as pictured by the conceptual view.
+Further complexity is also foreseen in the future, as pictured by the attached conceptual view. For safety reasons of public access, events organization, and so on, this further part will not be nonprofit.
 
 
