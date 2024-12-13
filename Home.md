@@ -27,6 +27,6 @@ A windows app is a feasible milestone, but in this case the geopositioning does 
 
 This app would be for exploration and navigation activities, entertaining and nonprofit (open source, free).
 
-Further complexity is also foreseen in the future, as pictured by the attached conceptual view. For safety reasons of public access, events organization, and so on, this further part will not be nonprofit.
+Further complexity is also foreseen in the future, as pictured by the attached [conceptual view](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/Conceptual-View-Ouitoo's%20future%20main%20screen.png). For safety reasons of public access, events organization, and so on, this further part will not be nonprofit.
 
 
