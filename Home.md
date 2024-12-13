@@ -2,12 +2,12 @@ Welcome to the Ouitoo TrackPlotter wiki!
 
 This wiki provides more information about the framework of the project. The project aims to develop a standalone app -kept simple- to the off-trail amateur. Additionally, the hiker, runner, adventurer, might use the app to position him/her self on a map of his/her creation, eventually.
 
-General Presentation
+# General Presentation
 
 Roughly, the user loads a map, scale and geoposition known, as a background layer. An automatic tracking starts, or on request positioning (the app would provide a button to enforce a call to the geopositioning service).
 The geopoints data of the user positioning will be plotted on a foreground layer. 
 
-At this point, the map is "oriented" to Polaris. Meaning, the geographic frame of reference of the map is aligned with the sides of the screen.
+At this point, the map is "oriented" to the geographic north. Meaning, the geographic frame of reference of the map is aligned with the sides of the screen.
 
 The basic specific functions would allow to lock the device screen, if used on a smartphone for instance. Such that the only way to orientate the map would be to orientate the device.
 
@@ -28,5 +28,25 @@ A windows app is a feasible milestone, but in this case the geopositioning does 
 This app would be for exploration and navigation activities, entertaining and nonprofit (open source, free).
 
 Further complexity is also foreseen in the future, as pictured by the attached [conceptual view](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/Conceptual-View-Ouitoo's%20future%20main%20screen.png). For safety reasons of public access, events organization, and so on, this further part will not be nonprofit.
+
+# Examples of exploration and navigation activities maps (test cases) - What is uploaded as a background layer
+
+In the previous paragraph, it is said "At this point, the map is "oriented" to Polaris".
+
+Real situations are more diverse. Below, the picture from the folder (info/Test Cases -Adventures.png) showing three different orientations:
+
+1. map PEACE CHANT: general case, blue lines show the direction of magnetic north (horizontal lines in this case);
+2. map UNION PLAZA: case of a map drawn to the magnetic north, blue lines are parallel to the vertical direction;
+3. map MEERGARTENWALD: case of a map not drawn to the magnetic north, but to the Polaris (direction of Polaris);
+
+![some test cases](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/Test%20Cases%20-Adventures.png)
+
+## Alignment to geographic north
+
+case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚ (clockwise) to be aligned to the magnetic north;
+case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north;
+case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (declination 5˚14')
+
+
 
 
