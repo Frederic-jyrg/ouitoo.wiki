@@ -1,4 +1,4 @@
-Welcome to the TrackPlotter wiki!
+Welcome to the Ouitoo TrackPlotter wiki!
 
 This wiki provides more information about the framework of the project. The project aims to develop a standalone app -kept simple- to the off-trail amateur. Additionally, the hiker, runner, adventurer, might use the app to position him/her self on a map of his/her creation, eventually.
 
