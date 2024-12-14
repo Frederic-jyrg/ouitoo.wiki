@@ -7,7 +7,7 @@ This wiki provides more information about the framework of the project. The proj
 Roughly, the user loads a map, scale and geoposition known, as a background layer. An automatic tracking starts, or on request positioning (the app would provide a button to enforce a call to the geopositioning service).
 The geopoints data of the user positioning will be plotted on a foreground layer. 
 
-At this point, the map is "oriented" to the geographic north. Meaning, the geographic frame of reference of the map is aligned with the sides of the screen.
+At this point, the map is "oriented" to Polaris. Meaning, the geographic (latitude/longitude) frame of reference of the map is aligned with the sides of the screen.
 
 The basic specific functions would allow to lock the device screen, if used on a smartphone for instance. Such that the only way to orientate the map would be to orientate the device.
 
@@ -41,11 +41,11 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 
 ![some test cases](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/Test%20Cases%20-Adventures.png)
 
-## Alignment to geographic north
+## Alignment to Polaris
 
-case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚ (clockwise) to be aligned to the magnetic north;
+case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚ (clockwise) to be aligned to the magnetic north -in this case, the choice of how the map is oriented is just a choice of the map maker, it is obvious that the map is drawn to the magnetic north, in the portrait layout situation, but presented as a landscape layout-;
 case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north;
-case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (declination 5˚14')
+case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (declination 5˚14' clockwise to have the map oriented to magnetic north)
 
 
 
