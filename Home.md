@@ -86,12 +86,27 @@ Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to b
 
 ### How to re-actualize to today's current magnetic declinations
 
-A user has not necessarily the information of what magnetic declination was used on his/her own material. In this case, he/she has to contact the map maker for more detail.
-In the present test cases, it is possible to assume what values were used based on the dates of the maps, provided that a topographic system exists with this information. Or, the user has to find a service giving an historical value of the magnetic declination in the time of the map drawing.
+A user has not necessarily the information of what magnetic declination was used on his/her own material if the map is drawn to the magnetic north. In this case, he/she has to contact the map maker for more detail.
+In the present test cases, it is possible to assume what values were used based on the dates of the maps, and provided that a topographic system exists with records of this information (in other words, give access to the topographic information used in the time of drawing the map). Or, the user has to find a service giving an historical value of the magnetic declination in the time of the map drawing.
 
-Re-actualizing to today's current magnetic declination or realigning to Polaris is the same user job. So, the accuracy of the plotter in ouitoo depends on this aspect. at the end, there will be the possibility to iterate by trial and error on the value of the "rotation angle" parameter based on a "in situ" track.
+Re-actualizing to today's current magnetic declination or realigning to Polaris is the same user job. So, the accuracy of the plotter in ouitoo depends on this aspect. As an ultimate possibility, there will be the possibility to iterate by trial and error on the value of the "rotation angle" parameter based on a "in situ" track to get the correct match between the map and the user tracks.
 
-Let us come back to an ideal situation in which, at home we have enough information.
+Let us come back to an ideal situation in which, at home, we have enough information about the map. 
+
+Information with the test cases maps:
+* PEACE CHANT:
+name of the file: "peace-chant-400-9-20-2019.png
+information from the map: South Park blocks
+A web search allows to find the location of this map (it's also in wikipedia) and to find a reference point.
+[45°30′55″N 122°40′59″W] -> latitude=45.51529746170863°, longitude=-122.68305170761518°
+However, it is not clear what point exactly these coordinates point to. In this case it is always possible to take a better relevant (a point that we see on the aerial photography for instance) reference.
+So, the better reference is the second bottom left lampost on the map:
+coordinates: latitude=45.51544123899559°, longitude=-122.6834007995527°
+* UNION PLAZA:
+
+* MEERGARTENWALD:
+
+
 40.81147001400959, -96.68791604213915  
 
 ## Discussion about the format and size of the test cases maps
