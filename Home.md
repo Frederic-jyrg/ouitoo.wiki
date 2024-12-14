@@ -55,11 +55,15 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 
 ## Summary
 
+
+
 ### Declinations Polaris to Magnetic North
 
-* PEACE CHANT: 15˚26' clockwise
-* UNION PLAZA: 
-* MEERGARTENWALD: 5˚14' direct (anti-clockwise)
+* PEACE CHANT: 15˚26' clockwise (-15.433˚)
+* UNION PLAZA: 3˚2'clockwise (-3.067˚) in 2021 [3˚9'clockwise (-3.15˚) in 3017]
+* MEERGARTENWALD: 5˚14' direct -anti-clockwise- (+5.233˚)
 
+Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).
 
+40.81147001400959, -96.68791604213915  
 
