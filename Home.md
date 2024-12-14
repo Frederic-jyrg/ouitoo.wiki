@@ -53,7 +53,7 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 * case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north and has rotated by 4˚(clockwise) to realign with the direction of Polaris;
 * case 3: because the map (MEERGARTENWALD) is drawn to Polaris, there is no need to rotate this map.
 
-## Summary
+## Summary about alignment of the maps in ouitoo trackplotter
 
 The maps that users would like to load for his/her activities are **not** necessarily oriented in a specific direction (examples presented above). So, it's a good idea for ouitoo trackplotter to keep this freedom and assume that user would like to have this choice.
 
@@ -84,5 +84,16 @@ In the examples of rotation referentials above:
 
 Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).
 
+### How to re-actualize to today's current magnetic declinations
+
+A user has not necessarily the information of what magnetic declination was used on his/her own material. In this case, he/she has to contact the map maker for more detail.
+In the present test cases, it is possible to assume what values were used based on the dates of the maps, provided that a topographic system exists with this information. Or, the user has to find a service giving an historical value of the magnetic declination in the time of the map drawing.
+
+Re-actualizing to today's current magnetic declination or realigning to Polaris is the same user job. So, the accuracy of the plotter in ouitoo depends on this aspect. at the end, there will be the possibility to iterate by trial and error on the value of the "rotation angle" parameter based on a "in situ" track.
+
+Let us come back to an ideal situation in which, at home we have enough information.
 40.81147001400959, -96.68791604213915  
+
+## Discussion about the format and size of the test cases maps
+
 
