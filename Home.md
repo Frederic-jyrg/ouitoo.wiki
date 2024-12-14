@@ -49,9 +49,9 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 
 ## Alignment to Polaris
 
-* case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚ (clockwise) to be aligned to the magnetic north -in this case, the choice of how the map is oriented is just a choice of the map maker, it is obvious that the map is drawn to the magnetic north, in the portrait layout situation, but presented as a landscape layout-;
-* case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north;
-* case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (rotation 5˚14' clockwise to have the map oriented to magnetic north)
+* case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚+ 15.433˚(clockwise) to be aligned to Polaris;
+* case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north and has rotated by 4˚(clockwise) to realign with the direction of Polaris;
+* case 3: because the map (MEERGARTENWALD) is drawn to Polaris, there is no need to rotate this map.
 
 ## Summary
 
@@ -80,7 +80,7 @@ In the examples of rotation referentials above:
 
 * PEACE CHANT: 15˚26' clockwise (-15.433˚)
 * UNION PLAZA: 3˚2'clockwise (-3.067˚) in 2021 [3˚9'clockwise (-3.15˚) in 3017]
-* MEERGARTENWALD: 5˚14' direct -anti-clockwise- (+5.233˚)
+* MEERGARTENWALD: 5˚14' direct -counterclockwise- (+5.233˚)
 
 Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).
 
