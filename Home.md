@@ -55,7 +55,26 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 
 ## Summary
 
+The maps that users would like to load for his/her activities are **not** necessarily oriented in a specific direction (examples presented above). So, it's a good idea for ouitoo trackplotter to keep this freedom and assume that user would like to have this choice.
 
+However, it's another good idea to keep the choice to use either a display with a map oriented to Polaris or/and (optionally with a button) oriented to magnetic north.
+
+Either for correction or just user enjoyment, the user will have to set a parameter "rotation angle" to allow the app to rotate the loaded map. 
+
+As a summary for a use of the maps above with an alignment to Polaris:
+* case 1 (PEACE CHANT): rotation angle = 105.433˚ (clockwise);
+* case 2 (UNION PLAZA): rotation angle = 4˚ (clockwise);
+* case 3 (MEERGARTENWALD): rotation angle = 0˚ ();
+
+
+Example of rotation systems:
+
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/angles-orientation.png)
+
+In the examples of rotation referentials above:
+* the "direct" rotation system and "POSITIVE (WEST)" rotation system have positive angles oriented in the same way;
+* the "clockwise" rotation system and "counterclockwise" rotation system have positive angles oriented in the opposite way;
+* the latitudes are coordinates counted positively from Greenwich to the east ("POSITIVE (EAST)" rotation system)
 
 ### Declinations Polaris to Magnetic North
 
