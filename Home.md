@@ -100,14 +100,26 @@ information from the map: South Park blocks
 A web search allows to find the location of this map (it's also in wikipedia) and to find a reference point.
 [45°30′55″N 122°40′59″W] -> latitude=45.51529746170863°, longitude=-122.68305170761518°
 However, it is not clear what point exactly these coordinates point to. In this case it is always possible to take a better relevant (a point that we see on the aerial photography for instance) reference.
-So, the better reference is the second bottom left lampost on the map:
+So, the better reference is the second bottom left lamp post on the map:
 coordinates: latitude=45.51544123899559°, longitude=-122.6834007995527°
+Scale: 1/400 (according to the name of the map);
+Date: 9-20-2019
+
 * UNION PLAZA:
+
+name of the file: "union-plaza-ocad-4000-04-09-2021.png"
+We find the following information:
+Reference point (the center tooth of the dam, south): latitude=40.81147001400959°, longitude=-96.68791604213915°  
+Scale: 1/4000 (version 1/4000 because the format is a tabloid format 11" x 17" -information on the map-)
+Date: 04-09-2021
 
 * MEERGARTENWALD:
 
+name of the file: "meergartenwald 7-19 - typical 5k.png"
+Reference point:
+Scale: 1:4000
+Date: 2023
 
-40.81147001400959, -96.68791604213915  
 
 ## Discussion about the format and size of the test cases maps
 
