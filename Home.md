@@ -74,7 +74,7 @@ Example of rotation systems:
 In the examples of rotation referentials above:
 * the "direct" rotation system and "POSITIVE (WEST)" rotation system have positive angles oriented in the same way;
 * the "clockwise" rotation system and "counterclockwise" rotation system have positive angles oriented in the opposite way;
-* the latitudes are coordinates counted positively from Greenwich to the east ("POSITIVE (EAST)" rotation system)
+* the longitudes are coordinates counted positively from Greenwich to the east ("POSITIVE (EAST)" rotation system)
 
 ### Declinations Polaris to Magnetic North
 
@@ -82,11 +82,12 @@ In the examples of rotation referentials above:
 * UNION PLAZA: 3˚2'clockwise (-3.067˚) in 2021 [3˚9'clockwise (-3.15˚) in 3017]
 * MEERGARTENWALD: 5˚14' direct -counterclockwise- (+5.233˚)
 
-Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).
+`Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).`
 
 ### How to re-actualize to today's current magnetic declinations
 
 A user has not necessarily the information of what magnetic declination was used on his/her own material if the map is drawn to the magnetic north. In this case, he/she has to contact the map maker for more detail.
+
 In the present test cases, it is possible to assume what values were used based on the dates of the maps, and provided that a topographic system exists with records of this information (in other words, give access to the topographic information used in the time of drawing the map). Or, the user has to find a service giving an historical value of the magnetic declination in the time of the map drawing.
 
 Re-actualizing to today's current magnetic declination or realigning to Polaris is the same user job. So, the accuracy of the plotter in ouitoo depends on this aspect. As an ultimate possibility, there will be the possibility to iterate by trial and error on the value of the "rotation angle" parameter based on a "in situ" track to get the correct match between the map and the user tracks.
@@ -95,22 +96,34 @@ Let us come back to an ideal situation in which, at home, we have enough informa
 
 Information with the test cases maps:
 * PEACE CHANT:
+
 name of the file: "peace-chant-400-9-20-2019.png
+
 information from the map: South Park blocks
+
 A web search allows to find the location of this map (it's also in wikipedia) and to find a reference point.
 [45°30′55″N 122°40′59″W] -> latitude=45.51529746170863°, longitude=-122.68305170761518°
+
 However, it is not clear what point exactly these coordinates point to. In this case it is always possible to take a better relevant (a point that we see on the aerial photography for instance) reference.
+
 So, the better reference is the second bottom left lamp post on the map:
+
 coordinates: latitude=45.51544123899559°, longitude=-122.6834007995527°
-Scale: 1/400 (according to the name of the map);
+
+Scale: 1/400 (according to the name of the map; 1:397.7 on the map);
+
 Date: 9-20-2019
 
 * UNION PLAZA:
 
 name of the file: "union-plaza-ocad-4000-04-09-2021.png"
+
 We find the following information:
+
 Reference point (the center tooth of the dam, south): latitude=40.81147001400959°, longitude=-96.68791604213915°  
+
 Scale: 1/4000 (version 1/4000 because the format is a tabloid format 11" x 17" -information on the map-)
+
 Date: 04-09-2021
 
 * MEERGARTENWALD:
