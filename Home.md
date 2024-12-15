@@ -2,7 +2,7 @@ Welcome to the Ouitoo TrackPlotter wiki!
 
 This wiki provides more information about the framework of the project. The project aims to develop a standalone app -kept simple- to the off-trail amateur. Additionally, the hiker, runner, adventurer, might use the app to position him/her self on a map of his/her creation, eventually.
 
-# General Presentation
+# 1. General Presentation
 
 Roughly, the user loads a map, scale and geoposition known, as a background layer. An automatic tracking starts, or on request positioning (the app would provide a button to enforce a call to the geopositioning service).
 The geopoints data of the user positioning will be plotted on a foreground layer. 
@@ -29,7 +29,7 @@ This app would be for exploration and navigation activities, entertaining and no
 
 Further complexity is also foreseen in the future, as pictured by the attached [conceptual view](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/Conceptual-View-Ouitoo's%20future%20main%20screen.png). For safety reasons of public access, events organization, and so on, this further part will not be nonprofit.
 
-# Examples of exploration and navigation activities maps (test cases) - What is uploaded as a background layer
+# 2. Examples of exploration and navigation activities maps (test cases) - What is uploaded as a background layer
 
 In the previous paragraph, it is said "At this point, the map is "oriented" to Polaris".
 
@@ -120,7 +120,7 @@ name of the file: "union-plaza-ocad-4000-04-09-2021.png"
 
 We find the following information:
 
-Reference point (the center tooth of the dam, south): latitude=40.81147001400959°, longitude=-96.68791604213915°  
+Reference point (the center tooth of the dam, south end): latitude=40.81147001400959°, longitude=-96.68791604213915°  
 
 Scale: 1/4000 (version 1/4000 because the format is a tabloid format 11" x 17" -information on the map-)
 
@@ -129,8 +129,11 @@ Date: 04-09-2021
 * MEERGARTENWALD:
 
 name of the file: "meergartenwald 7-19 - typical 5k.png"
-Reference point:
+
+Reference point: latitude=33.7828276802268, longitude=-84.37675237148515
+
 Scale: 1:4000
+
 Date: 2023
 
 
