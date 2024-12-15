@@ -97,7 +97,7 @@ Let us come back to an ideal situation in which, at home, we have enough informa
 Information with the test cases maps:
 * PEACE CHANT:
 
-name of the file: "peace-chant-400-9-20-2019.png
+name of the file: ["peace-chant-400-9-20-2019.png"](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/peace-chant-400-9-20-2019.png)
 
 information from the map: South Park blocks
 
@@ -116,7 +116,7 @@ Date: 9-20-2019
 
 * UNION PLAZA:
 
-name of the file: "union-plaza-ocad-4000-04-09-2021.png"
+name of the file: ["union-plaza-ocad-4000-04-09-2021.png"](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/union-plaza-ocad-4000-04-09-2021.png)
 
 We find the following information:
 
@@ -128,7 +128,7 @@ Date: 04-09-2021
 
 * MEERGARTENWALD:
 
-name of the file: "meergartenwald 7-19 - typical 5k.png"
+name of the file: ["meergartenwald 7-19 - typical 5k.png"](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/meergartenwald%207-19%20-%20typical%205k.png)
 
 Reference point: latitude=33.7828276802268, longitude=-84.37675237148515
 
