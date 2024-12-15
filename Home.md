@@ -138,34 +138,10 @@ Date: 2023
 
 ### Current Day Magnetic Declinations
 
-* PEACE CHANT: latitude=45.51544123899559°, longitude=-122.6834007995527°;
-<html>
-<body>
-<!--StartFragment-->
-2024-12-15 | 14.72° E
-<!--EndFragment-->
-</body>
-</html>
+* PEACE CHANT: latitude=45.51544123899559°, longitude=-122.6834007995527°; 2024-12-15 | 14.72° E
 
-* UNION PLAZA: latitude=40.81147001400959°, longitude=-96.68791604213915°;
-<html>
-<body>
-<!--StartFragment-->
-2024-12-15 | 2.56° E
-<!--EndFragment-->
-</body>
-</html>
+* UNION PLAZA: latitude=40.81147001400959°, longitude=-96.68791604213915°; 2024-12-15 | 2.56° E
 
-* MEERGARTENWALD: latitude=33.7828276802268, longitude=-84.37675237148515; <html>
-<html>
-<body>
-<!--StartFragment-->
-2024-12-15 | 5.57° W
--- | --
-
-
-<!--EndFragment-->
-</body>
-</html>
+* MEERGARTENWALD: latitude=33.7828276802268, longitude=-84.37675237148515; 2024-12-15 | 5.57° W
 
 Source: https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml
