@@ -130,13 +130,23 @@ Date: 04-09-2021
 
 name of the file: ["meergartenwald 7-19 - typical 5k.png"](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/meergartenwald%207-19%20-%20typical%205k.png)
 
-Reference point: latitude=33.7828276802268, longitude=-84.37675237148515
+Reference point: latitude=33.7828276802268°, longitude=-84.37675237148515°
 
 Scale: 1:4000
 
 Date: 2023
 
+* PEACE CHANT: latitude=45.51544123899559°, longitude=-122.6834007995527°;
+* UNION PLAZA: latitude=40.81147001400959°, longitude=-96.68791604213915°;
+* MEERGARTENWALD: latitude=33.7828276802268, longitude=-84.37675237148515; <html>
+<body>
+<!--StartFragment-->
+2024-12-15 | 5.57°
+-- | --
 
-## Discussion about the format and size of the test cases maps
+
+<!--EndFragment-->
+</body>
+</html>
 
 
