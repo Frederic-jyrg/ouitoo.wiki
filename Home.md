@@ -137,7 +137,6 @@ Scale: 1:4000
 Date: 2023
 
 * PEACE CHANT: latitude=45.51544123899559°, longitude=-122.6834007995527°;
-
 <html>
 <body>
 <!--StartFragment-->
@@ -150,7 +149,6 @@ Date: 2023
 </html>
 
 * UNION PLAZA: latitude=40.81147001400959°, longitude=-96.68791604213915°;
-
 <html>
 <body>
 <!--StartFragment-->
@@ -163,7 +161,6 @@ Date: 2023
 </html>
 
 * MEERGARTENWALD: latitude=33.7828276802268, longitude=-84.37675237148515; <html>
-
 <html>
 <body>
 <!--StartFragment-->
