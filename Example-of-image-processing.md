@@ -8,8 +8,14 @@ Both the initial version for desktop and the version for mobile device (later) w
 
 ## Test cases maps
 
-Below is an example of requirement of map loading for the three test cases described in page 1.
+Below is an example of requirement (how ouitoo trackplotter should behave) of map loading for the three test cases described in page 1.
 
-This is for example, a state after setting the dimensional features of the images and how they relate to the geographical coordinates reference system.
+This is for example, a state after setting the dimensional features of the images and how they relate to the geographical coordinates reference system and before a user validation (it's why at this step the North needle is set, by default, toward the top of the screen).
+
+This view is expected for the mobile device version because it is not expected to have a service on desktop to get a directional information -of the screen, and/or the device-.
+
+These views correspond to a setting with the maps oriented to Polaris.
+
+
 
 
