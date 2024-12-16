@@ -21,17 +21,19 @@ This view is expected for the mobile device version because it is not expected t
 These views correspond to a setting with the maps oriented to Polaris, shown at scale 1/2. An example of directional pointer widget is also shown in the case of a use with a Polaris "compass".
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/typical%20views.png)
 
+For example, the map is positioned with the reference point (see [page 1](https://github.com/Frederic-jyrg/ouitoo/wiki#:~:text=Security-,Home,-Edit) at the center of the screen.
+
 ## Format and size of the test cases maps 
 
 In the views above, at scale 1/2, the raster images have been previously issued in their original format (in inches):
-* Case 1 PEACE CHANT: 13.33333333 x 7.5
+* Case 1: PEACE CHANT: 13.33333333 x 7.5
 * Case 2: UNION PLAZA: 11 x 17
 * Case 3: MEERGARTENWALD: 17 x 22
 
 In which 96 pixels are used to produce the raster image in png format for both vertical and horizontal directions. In such a way that it is clear that, at 96 dpi, these images show the maps at their real drawing scale (viewed at zoom 100% at this point).
 
 In pixels (96 dpi):
-* Case 1 PEACE CHANT: 1280 x 720
+* Case 1: PEACE CHANT: 1280 x 720
 * Case 2: UNION PLAZA: 1056 x 1632
 * Case 3: MEERGARTENWALD: 1632 x 2112
 
