@@ -72,3 +72,5 @@ mobiles/smartphones: touchscreen key
 desktop/laptop: inactive
 
 mobiles/smartphones: inactive
+
+`the maps just rotate automatically with respect to the device orientation to keep alignment with north directions (either Polaris or Magnetic)`
