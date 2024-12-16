@@ -37,7 +37,7 @@ In pixels (96 dpi):
 * Case 2: UNION PLAZA: 1056 x 1632, scale 1:4000
 * Case 3: MEERGARTENWALD: 1632 x 2112, scale 1:4000
 
-## Example of views (requirements)
+## Example of views (requirements/specs)
 
 ouitoo trackplotter will be able to allow panning and zooming for both Polaris or Magnetic compasses for the mobile device versions.
 
@@ -54,3 +54,18 @@ As said in page 1 ouitoo trackplotter will able to set the map at any user rotat
 So, below here's an example of view in the magnetic mode with a declination corrected to a today's value. A possible capability in ouitoo trackplotter would be to plot the today's magnetic direction lines. For example in the snip below, we see a difference between the north lines of the drawing and the today's north lines (this in magnetic mode).
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/typical%20views%20-union%20plaza%20corrected.png)
+
+### zoom function
+
+desktop/laptop: mouse scrolling
+mobiles/smartphones: touchscreen key
+
+### pan function
+
+desktop/laptop:  mouse click and drag
+mobiles/smartphones: touchscreen key
+
+### rotate function
+
+desktop/laptop: inactive
+mobiles/smartphones: inactive
