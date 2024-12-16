@@ -37,5 +37,14 @@ In pixels (96 dpi):
 * Case 2: UNION PLAZA: 1056 x 1632, scale 1:4000
 * Case 3: MEERGARTENWALD: 1632 x 2112, scale 1:4000
 
+## Example of views (requirements)
 
+ouitoo trackplotter will be able to allow panning and zooming for both Polaris or Magnetic compasses for the mobile device versions.
+
+In the example views below, for case 2 map UNION PLAZA, the track of a user is shown in the Polaris mode (left) and the Magnetic mode (right). The snips are centered on post number 7 and the track shows a progression from post #6 to post #7 (achieved). The map is oriented in the progression direction from post #7 to post #8 relative to the device position, but relative to Polaris (left) and relative to Magnetic North (right).
+
+These functions are possible by using the relevant services.
+
+The views are shown at 100% (left) and zoomed to 300% (right). So, the right view is shown at 3x96dpi, but was issued at 96dpi (see above). This explains the raster aspect.
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/typical%20views%20-union%20plaza.png)
 
