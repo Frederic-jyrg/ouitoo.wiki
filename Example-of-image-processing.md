@@ -58,14 +58,17 @@ So, below here's an example of view in the magnetic mode with a declination corr
 ### zoom function
 
 desktop/laptop: mouse scrolling
+
 mobiles/smartphones: touchscreen key
 
 ### pan function
 
 desktop/laptop:  mouse click and drag
+
 mobiles/smartphones: touchscreen key
 
 ### rotate function
 
 desktop/laptop: inactive
+
 mobiles/smartphones: inactive
