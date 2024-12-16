@@ -82,7 +82,7 @@ In the examples of rotation referentials above:
 * UNION PLAZA: 3˚2'clockwise (-3.067˚) in 2021 [3˚9'clockwise (-3.15˚) in 3017]
 * MEERGARTENWALD: 5˚14' direct -counterclockwise- (+5.233˚)
 
-`Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be corrected to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).`
+`Comment: in fact, the map UNION PLAZA is oriented to a direction that needs to be adjusted to match either the magnetic north today (as per today's date) or Polaris. The map was drawn to -4˚ to Polaris. Thus, it is needed to rotate by 4˚ clockwise to realign to Polaris. Finally, it is necessary to orientate the map at today's magnetic declination, rotation by -2.55° (as proposed by the service https://www.magnetic-declination.com/, today's magnetic declination is +2°33' POSITIVE (EAST)).`
 
 ### How to re-actualize to today's current magnetic declinations
 
