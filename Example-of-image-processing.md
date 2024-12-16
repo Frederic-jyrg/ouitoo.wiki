@@ -42,6 +42,7 @@ In pixels (96 dpi):
 ouitoo trackplotter will be able to allow panning and zooming for both Polaris or Magnetic compasses for the mobile device versions.
 
 In the example views below, for case 2 map UNION PLAZA, the track of a user is shown in the Polaris mode (left) and the Magnetic mode (right). The snips are centered on post number 7 and the track shows a progression from post #6 to post #7 (achieved). The map is oriented in the progression direction from post #7 to post #8 relative to the device position, but relative to Polaris (left) and relative to Magnetic North (right).
+According to [page 1](https://github.com/Frederic-jyrg/ouitoo/wiki#:~:text=Security-,Home,-Edit), the difference in orientation is 
 
 These functions are possible by using the relevant services.
 
