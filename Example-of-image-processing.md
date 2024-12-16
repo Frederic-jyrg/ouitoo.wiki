@@ -1,3 +1,5 @@
+In this page, typical conceptual screenshots of ouitoo trackplotter capability and basic panning and zooming image processing.
+
 # Loading the maps
 
 Primarily, ouitoo trackplotter is able to load a map of user interest in a raster image format, typically png (portable network graphic).
@@ -8,7 +10,7 @@ Both the initial version for desktop and the version for mobile device (later) w
 
 ## Test cases maps
 
-Below is an example of requirement (how ouitoo trackplotter should behave) of map loading for the three test cases described in page 1.
+Below is an example of requirement (how ouitoo trackplotter should behave) of map loading for the three test cases described in [page 1](https://github.com/Frederic-jyrg/ouitoo/wiki#:~:text=Security-,Home,-Edit).
 
 This is for example, a state after setting the dimensional features of the images and how they relate to the geographical coordinates reference system and before a user validation (it's why at this step the North needle is set, by default, toward the top of the screen).
 
@@ -21,8 +23,17 @@ These views correspond to a setting with the maps oriented to Polaris, shown at 
 
 ## Format and size of the test cases maps 
 
-In the views above, at scale 1/2, the raster images have been previously issued in their original format:
+In the views above, at scale 1/2, the raster images have been previously issued in their original format (in inches):
+* Case 1 PEACE CHANT: 13.33333333 x 7.5
+* Case 2: UNION PLAZA: 11 x 17
+* Case 3: MEERGARTENWALD: 17 x 22
 
+In which 96 pixels are used to produce the raster image in png format for both vertical and horizontal directions. In such a way that it is clear that, at 96 dpi, these images show the maps at their real drawing scale (viewed at zoom 100% at this point).
+
+In pixels (96 dpi):
+* Case 1 PEACE CHANT: 1280 x 720
+* Case 2: UNION PLAZA: 1056 x 1632
+* Case 3: MEERGARTENWALD: 1632 x 2112
 
 
 
