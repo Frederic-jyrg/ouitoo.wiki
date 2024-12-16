@@ -30,12 +30,12 @@ In the views above, at scale 1/2, the raster images have been previously issued 
 * Case 2: UNION PLAZA: 11 x 17
 * Case 3: MEERGARTENWALD: 17 x 22
 
-In which 96 pixels are used to produce the raster image in png format for both vertical and horizontal directions. In such a way that it is clear that, at 96 dpi, these images show the maps at their real drawing scale (viewed at zoom 100% at this point).
+In which 96 pixels are used to produce the raster image in png format for both vertical and horizontal directions. In such a way that it is clear that, at 96 dpi, these images show the maps at their corresponding drawing scale (viewed at zoom 100% at this point).
 
 In pixels (96 dpi):
-* Case 1: PEACE CHANT: 1280 x 720
-* Case 2: UNION PLAZA: 1056 x 1632
-* Case 3: MEERGARTENWALD: 1632 x 2112
+* Case 1: PEACE CHANT: 1280 x 720, scale 1:400
+* Case 2: UNION PLAZA: 1056 x 1632, scale 1:4000
+* Case 3: MEERGARTENWALD: 1632 x 2112, scale 1:4000
 
 
 
