@@ -14,8 +14,8 @@ This is for example, a state after setting the dimensional features of the image
 
 This view is expected for the mobile device version because it is not expected to have a service on desktop to get a directional information -of the screen, and/or the device-.
 
-These views correspond to a setting with the maps oriented to Polaris.
-
+These views correspond to a setting with the maps oriented to Polaris, shown at scale 1/2. An example of directional pointer widget is also shown in the case of a use with a Polaris "compass".
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/typical%20views.png)
 
 
 
