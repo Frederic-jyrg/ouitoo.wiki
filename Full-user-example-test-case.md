@@ -34,6 +34,8 @@ Step 3: Measure the distance between the two points (right click, Measure distan
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/user%20test%20case/Slide3.PNG)
 
+Step 4:
+
 For example, just crop the image to the two points picked up in steps 1  and 2. This allows to determine the height and width of the image corresponding to the distance in real.
 
 Cropped to the two points, the [zone of interest](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/user%20test%20case/user%20case%20example.PNG) has an height of 862 px and a width of 816 px for 25.88 km (25,880,000 mm).
