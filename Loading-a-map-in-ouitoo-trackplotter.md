@@ -44,8 +44,18 @@ step6 (similar to step 4):  example of user setting for a second point (i. the m
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide6.PNG)
 
-step7:   
+At this point, two points have been set up on the map and their latitude and longitude are known.
+
+step7: a new pop-up opens with new settings needed for the map (Distance in [m] meters-, between the two points set in the previous steps, the "Scale" of the map, in fact the divisor value, the "Rotation angle"  (clockwise), value of the desired rotation to fit the map in the desired direction (Polaris of Magnetic directions) and the desired direction Polaris -enter:"P"- or Magnetic North enter:"M") -> The validation smileys are inactive at this point.
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide7.PNG)
+
+step8: All the values are entered
+-> Validation by clicking the smiley
+
+Back to step 7 while the values are not all filled in.
+
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide8.PNG)
+
+
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide9.PNG)
