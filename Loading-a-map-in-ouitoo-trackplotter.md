@@ -57,5 +57,12 @@ Back to step 7 while the values are not all filled in.
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide8.PNG)
 
+step9: Set up completed! congratulations!
+-> Start by clicking the north widget
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide9.PNG)
+
+step10: Track started, the current position circles the current position. 
+
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide10.PNG)
+
