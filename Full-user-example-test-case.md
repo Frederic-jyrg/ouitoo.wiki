@@ -48,7 +48,7 @@ in javascript: double My_Hypotenuse = Math.sqrt(862 * 862 + 816 * 816);
 
 In a 96 dpi framework, My_Hypotenuse has therefore a value of 314 mm.
 
-This gives scale of 1:82,406 for this user test case: [user test case example](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/user%20test%20case/user%20case%20example.PNG)
+This gives a scale of 1:82,406 for this user test case: [user test case example](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/user%20test%20case/user%20case%20example.PNG)
 
 # 3. Loading map in ouitoo trackplotter
 
