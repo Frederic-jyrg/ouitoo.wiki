@@ -9,3 +9,12 @@ So, the most tricky point for the user is to set up correctly the map (it would 
 
 2. Set up the map
 
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide1.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide2.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide3.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide4.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide5.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide6.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide7.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide8.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide9.PNG)
