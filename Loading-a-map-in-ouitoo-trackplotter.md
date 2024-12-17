@@ -62,7 +62,7 @@ step9: Set up completed! congratulations!
 
 ![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide9.PNG)
 
-step10: Track started, the current position circles the current position. 
+step10: Track started, the current position circles the current position, the widget points to the north, the map is oriented to the device in the direction of progression.
 
-![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide10.PNG)
+![](https://github.com/Frederic-jyrg/ouitoo/blob/main/info/setup-peacechant-2/Slide10.png)
 
