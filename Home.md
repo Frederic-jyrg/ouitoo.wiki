@@ -45,7 +45,7 @@ Real situations are more diverse. Below, the picture from the folder (info/Test 
 
 * case 1: for this map (PEACE CHANT), the map has to be rotated by 90˚ (clockwise) to be aligned to the magnetic north -in this case, the choice of how the map is oriented is just a choice of the map maker, it is obvious that the map is drawn to the magnetic north, in the portrait layout situation, but presented as a landscape layout-;
 * case 2: the map (UNION PLAZA) is drawn and aligned to the magnetic north;
-* case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (rotation 5˚14' clockwise to have the map oriented to magnetic north)
+* case 3: because the map (MEERGARTENWALD) is drawn to Polaris, the declination has to be set to rotate and get the map aligned to the magnetic north (rotation 5˚14' counter-clockwise to have the map oriented to magnetic north)
 
 ## Alignment to Polaris
 
